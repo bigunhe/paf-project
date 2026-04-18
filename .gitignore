@@ -20,8 +20,6 @@ dist/
 # ========================
 # Environment & Secrets
 # ========================
-.env
-.env.*
 
 # ========================
 # IDE
@@ -30,7 +28,6 @@ dist/
 *.iml
 *.iws
 *.ipr
-.vscode/
 *.swp
 *.swo
 
@@ -39,3 +36,4 @@ dist/
 # ========================
 .DS_Store
 Thumbs.db
+config.bat
